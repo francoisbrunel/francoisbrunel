@@ -1,16 +1,18 @@
-## Hi there 👋
+👋 Bonjour,
 
-<!--
-**francoisbrunel/francoisbrunel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+La majorité de mes projets GitHub sont privés
+(confidentialité clients / projets business).
 
-Here are some ideas to get you started:
+🔧 Domaines de travail :
+- Automatisation & orchestration (n8n, Docker)
+- Traitement et fiabilisation de documents (PDF)
+- Intégrations API (Salesforce, services tiers)
+- Outils internes orientés productivité
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Exemples de projets réalisés :
+- Automatisation de workflows documentaires complexes
+- Outils de correction et normalisation de fichiers
+- Pipelines backend orientés performance et fiabilité
+
+📊 Mon activité GitHub reflète mon travail réel,
+même si le code source n’est pas public.
